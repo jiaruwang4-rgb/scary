@@ -1,0 +1,17 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "Stitches Monster",
+    "Description": "Gaze-driven monster encounter for Round 2.",
+    "Category": "Gameplay",
+    "EnabledByDefault": false,
+    "CanContainContent": false,
+    "Modules": [
+        {
+            "Name": "StitchesMonster",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ]
+}

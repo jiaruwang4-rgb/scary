@@ -1,0 +1,10 @@
+/Saved/
+/Intermediate/
+/DerivedDataCache/
+/Binaries/
+**/Intermediate/
+*.pdb
+*.suo
+*.user
+.env*
+.edge_png_export_profile*/

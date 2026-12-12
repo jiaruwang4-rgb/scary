@@ -1,0 +1,16 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "VR Doors",
+    "Description": "Native hinged door interaction for Horror Apartment.",
+    "Category": "Gameplay",
+    "EnabledByDefault": false,
+    "CanContainContent": false,
+    "Plugins": [
+        { "Name": "EnhancedInput", "Enabled": true }
+    ],
+    "Modules": [
+        { "Name": "VRDoors", "Type": "Runtime", "LoadingPhase": "Default" }
+    ]
+}
